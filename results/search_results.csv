@@ -1,0 +1,9 @@
+algorithm,size,microseconds_per_search
+Linear Search,1000,40.779
+Binary Search,1000,2.776
+Linear Search,10000,394.475
+Binary Search,10000,3.891
+Linear Search,100000,6126.259
+Binary Search,100000,5.658
+Linear Search,1000000,82034.783
+Binary Search,1000000,12.886
